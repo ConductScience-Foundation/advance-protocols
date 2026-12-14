@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these classroom protocols or analysis scripts, please cite this repository."
+title: "ConductScience Foundation Advance Program Open Protocols"
+type: software
+version: 0.1.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/ConductScience-Foundation/advance-protocols"
+url: "https://conductsciencefoundation.org/advance"
+keywords:
+  - stem-education
+  - ap-research
+  - cognitive-psychology
+  - stroop-test
+  - behavioral-science
+  - open-science
+authors:
+  - given-names: Shuhan
+    family-names: He
+    affiliation: "ConductScience Foundation"
+    orcid: "https://orcid.org/0000-0002-9902-5077"
+  - name: "ConductScience Foundation"
+    website: "https://conductsciencefoundation.org"

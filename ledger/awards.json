@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.1.0",
+  "updated": "2026-12-14",
+  "policy": "School and student names remain omitted unless explicit written consent is recorded. Completed awards and offered/pending awards are distinguished explicitly.",
+  "awards": [
+    {
+      "award_id": "ADV-2026-001",
+      "status": "completed",
+      "category": "apparatus",
+      "item": "Drosophila Y Maze",
+      "provider": "ConductScience Foundation Advance Program (hardware sourced from ConductScience, Inc.)",
+      "school_label": "Public high school medical sciences magnet (New Jersey)",
+      "course_type": "Honors science research course",
+      "implementation_date": "2026-01",
+      "naming_consent": false
+    },
+    {
+      "award_id": "ADV-2027-001",
+      "status": "offered",
+      "category": "software",
+      "item": "ConductCognition Academic Research License (1 year)",
+      "provider": "ConductScience Foundation Advance Program (no-cost in-kind license provided by ConductScience, Inc.)",
+      "school_label": "Public high school (Michigan)",
+      "course_type": "AP Research (Stroop Color-Word Test study)",
+      "target_activation_date": "2027-01-01",
+      "naming_consent": false
+    }
+  ]
+}
